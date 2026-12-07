@@ -3,6 +3,7 @@ FROM alpine:3.24
 # Устанавливаем Nginx (OpenSSL 3.5), модуль headers-more, CLI openssl, Certbot, Supervisor, envsubst и полный набор PHP 8.3 для WP/Drupal
 RUN apk add --no-cache \
     openssl \
+    curl \
     nginx \
     nginx-mod-http-headers-more \
     certbot \

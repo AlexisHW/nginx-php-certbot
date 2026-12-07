@@ -3,6 +3,7 @@ FROM alpine:3.24
 # Устанавливаем Nginx (OpenSSL 3.5), CLI openssl, Certbot с плагином Nginx, Supervisor, PHP 8.3 и envsubst
 RUN apk add --no-cache \
     openssl \
+    curl \
     nginx \
     certbot \
     certbot-nginx \
