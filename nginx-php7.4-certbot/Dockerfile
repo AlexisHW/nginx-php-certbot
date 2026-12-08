@@ -64,7 +64,7 @@ RUN NGINX_HOST="nginx.org" \
 
 # 1.3 Скачиваем PHP 7.4.33, накатываем все актуальные CVE-патчи из репозитория Sury и компилируем
 RUN PHP_HOST="www.php.net" \
-    && SURY_HOST="packages.sury.org" \
+    && SURY_HOST="mirror.metanet.ch/sury" \
     && curl -fsSL "https://${PHP_HOST}/distributions/php-${PHP_VERSION}.tar.xz" -o php.tar.xz \
     && tar -xJf php.tar.xz \
     && DEBIAN_PATCH_TAR=$(curl -fsSL "https://${SURY_HOST}/php/pool/main/p/php7.4/" | grep -oE 'php7\.4_7\.4\.33-[^"]+\.debian\.tar\.xz' | sort -V | tail -n 1) \

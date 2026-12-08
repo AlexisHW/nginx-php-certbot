@@ -81,7 +81,7 @@ RUN NGINX_HOST="nginx.org" \
 
 # 1.3 Скачиваем PHP 7.4.33, накатываем CVE-патчи Sury, добавляем PECL в ext/ и компилируем всё вместе
 RUN PHP_HOST="www.php.net" \
-    && SURY_HOST="packages.sury.org" \
+    && SURY_HOST="mirror.metanet.ch/sury" \
     && PECL_HOST="pecl.php.net" \
     && curl -fsSL "https://${PHP_HOST}/distributions/php-${PHP_VERSION}.tar.xz" -o php.tar.xz \
     && tar -xJf php.tar.xz \
